@@ -9,7 +9,6 @@
 
 <p align="center">
   2nd-year Computer Science student at <b>KMUTT (School of Information Technology)</b>.<br/>
-  I enjoy designing systems, seeing the big picture, and building software end-to-end with AI agents.
 </p>
 
 ---
@@ -19,7 +18,6 @@
 - 🎓 B.Sc. Computer Science (English Program), KMUTT, Year 2
 - 💼 Freelance: built an AI-powered metal sheet roof & wall design generator for **SJJ Group**, covering requirements, database, UX/UI and CI/CD deployment
 - 🧠 Interested in **Software Engineering**, **AI Engineering** and **system architecture**
-- 🔍 **Open to a part-time position or internship in an AI / Software Engineering team (Jun – Jul 2027)**
 
 ---
 
