@@ -41,10 +41,17 @@
   <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
 </p>
 
-**Design & AI**
+**Design**
 
 <p>
   <img src="https://skillicons.dev/icons?i=figma" />
+  <img src="https://skillicons.dev/icons?i=photoshop" />
+</p>
+
+**Currently Exploring**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
 <!-- <p>
