@@ -17,7 +17,7 @@
 
 - 🎓 B.Sc. Computer Science (English Program), KMUTT, Year 2
 - 💼 Freelance: built an AI-powered metal sheet roof & wall design generator for **SJJ Group**, covering requirements, database, UX/UI and CI/CD deployment
-- 🧠 Interested in **Software Engineering**, **AI Engineering** and **system architecture**
+- 🧠 Interested in **Software Engineering**, **AI Engineering** and **Full-Stack Developer**
 
 ---
 
