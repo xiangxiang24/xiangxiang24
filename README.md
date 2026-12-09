@@ -47,13 +47,13 @@
   <img src="https://skillicons.dev/icons?i=figma" />
 </p>
 
-<p>
+<!-- <p>
   <img src="https://img.shields.io/badge/Google%20Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/Antigravity-1F2A44?style=for-the-badge&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logoColor=white" />
-</p>
+</p> -->
 
 ---
 
